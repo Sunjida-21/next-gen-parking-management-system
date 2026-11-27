@@ -50,25 +50,25 @@ flowchart TD
 
 ### Top view
 
-![Top view](images/prototype-top.jpeg)
+![Top view](prototype-top.jpeg)
 
 ### Hardware assembly
 
-![Hardware assembly](images/hardware-assembly.jpeg)
+![Hardware assembly](hardware-assembly.jpeg)
 
 ### Sample circuit diagram from the academic report
 
-![Sample circuit](images/circuit-diagram.png)
+![Sample circuit](circuit-diagram.pngg)
 
 The diagram is a report illustration; use the sketch pin assignments and verify actual wiring before powering hardware.
 
 ## Getting started
 
 1. Download or clone this repository.
-2. Open `Main_code_fill_Parking/Main_code_fill_Parking.ino` in Arduino IDE.
+2. Open `Main_code_fill_Parking.ino` in Arduino IDE.
 3. Install MFRC522, LiquidCrystal_I2C and Servo through Library Manager if missing. SPI and Wire are provided with the Arduino board core.
 4. Select Arduino Mega or Mega 2560 and the correct serial port.
-5. Review [hardware notes](docs/HARDWARE.md). Use only appropriately rated power and logic levels.
+5. Review [hardware notes](HARDWARE.md). Use only appropriately rated power and logic levels.
 6. Replace the illustrative RFID UIDs locally with your own lab test cards. Do not commit actual access-card identifiers.
 7. Verify/compile the sketch before uploading to the lab board.
 
@@ -79,10 +79,7 @@ Daffodil International University — Department of Computer Science and Enginee
 | Team member | Contribution (as reported) |
 |---|---|
 | Arman Ahmed Miraj | System design, implementation, testing, resource allocation |
-| Suraia Islam | System design, resource allocation |
-| Sunjida Mahamud Sinty | System implementation, testing |
-| Jahan Ibne Delowar | System design, implementation |
-| Anamika Sikder | System design, testing |
+| Sunjida Mahamud Sinty | System implementation, testing, resource allocation |
 
 Supervisor: Amir Sohel, Lecturer (Senior Scale).
 
