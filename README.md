@@ -2,7 +2,7 @@
 
 An Arduino-based academic prototype for automated vehicle access and parking slot monitoring, developed for CSE224 (Digital Logic Design Lab) at Daffodil International University in December 2024.
 
-![Completed parking prototype](images/prototype-front.jpeg)
+![Completed parking prototype](./prototype-front.jpeg)
 
 ## Overview
 
